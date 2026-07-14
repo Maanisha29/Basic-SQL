@@ -1,1 +1,15 @@
+# Basic SQL:
+   This repository contains my basic SQL practice queries using MySQL.
 
+
+## Topic Covered:
+    1. CREATE TABLE.
+    2. INSERT INTO.
+    3. SELECT.
+    4. WHERE.
+    5. DISTINCT.
+
+
+##Tools Used:
+     1. MySQL.
+     2. Visual Studio Code.
